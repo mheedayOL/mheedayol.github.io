@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Janet Olamide Olagunju | Cybersecurity Analyst (SOC)</title>
+<meta name="description" content="Cybersecurity analyst focused on SOC operations. Wazuh home lab, detection and investigation write-ups.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f3f6f8; --surface:#ffffff; --ink:#14202b; --muted:#506070;
+  --line:#d3dce4; --accent:#0b6e6e; --accent-ink:#ffffff; --signal:#c2410c;
+  --head:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"Source Sans 3","Segoe UI",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e161d; --surface:#15212b; --ink:#e6edf3; --muted:#9db0bf;
+    --line:#26384a; --accent:#4fd1c5; --accent-ink:#06201e; --signal:#fb923c;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+header.nav{border-bottom:1px solid var(--line)}
+header.nav .wrap{display:flex;gap:1.25rem;flex-wrap:wrap;align-items:center;justify-content:space-between;padding-top:1rem;padding-bottom:1rem}
+.brand{font:700 1.05rem var(--head);color:var(--ink);text-decoration:none}
+nav a{margin-left:1.1rem;color:var(--muted);text-decoration:none;font-weight:600}
+nav a:hover{color:var(--accent)}
+.hero{padding:4.5rem 0 3.5rem}
+.hero h1{font:800 clamp(2.6rem,8vw,5.2rem)/1.02 var(--head);letter-spacing:-.03em;margin:0 0 1.25rem;max-width:14ch}
+.hero p.lead{font-size:1.25rem;max-width:40rem;margin:0 0 1.75rem;color:var(--muted)}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.2rem;border-radius:.4rem;font-weight:600;text-decoration:none;border:2px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{color:var(--accent)}
+.creds{display:flex;flex-wrap:wrap;gap:.5rem;margin:2rem 0 0;padding:0;list-style:none}
+.creds li{border:1px solid var(--line);background:var(--surface);padding:.3rem .8rem;border-radius:2rem;font-size:.95rem}
+section{padding:3rem 0;border-top:1px solid var(--line)}
+h2{font:700 1.9rem/1.2 var(--head);margin:0 0 1.25rem;letter-spacing:-.01em}
+h3{font:700 1.3rem/1.3 var(--head);margin:0 0 .25rem}
+.prose{max-width:42rem}
+.project{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:.4rem;padding:1.5rem;margin-bottom:1.25rem}
+.project.wip{border-left-color:var(--signal)}
+.status{font-size:.95rem;color:var(--muted);margin:0 0 .75rem}
+.project ul{margin:.5rem 0 1rem;padding-left:1.2rem}
+.project li{margin:.3rem 0}
+.tools{color:var(--muted);font-size:.98rem;margin:.25rem 0 1rem}
+.writeups{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;padding:0;list-style:none;margin:0}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.25rem}
+.skills div{background:var(--surface);border:1px solid var(--line);border-radius:.4rem;padding:1.1rem 1.25rem}
+.skills p{margin:.4rem 0 0;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--muted);font-size:.95rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top">Janet Olagunju</a>
+  <nav aria-label="Main">
+    <a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a>
+  </nav>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+  <h1>Janet Olamide Olagunju</h1>
+  <p class="lead">Cybersecurity analyst focused on security operations. I build detection labs, investigate alerts and document what I find.</p>
+  <div class="btns">
+    <a class="btn primary" href="#projects">See my projects</a>
+    <a class="btn ghost" href="https://github.com/mheedayOL/soc-home-lab/">SOC home lab on GitHub</a>
+    <a class="btn ghost" href="Janet-Olagunju-CV.pdf">Download CV</a>
+  </div>
+  <ul class="creds" aria-label="Credentials">
+    <li>Certified in Cybersecurity (CC), ISC2</li>
+    <li>IBM Cybersecurity Analyst</li>
+    <li>TryHackMe SOC Level 1</li>
+  </ul>
+</div>
+
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+
+  <article class="project">
+    <h3>SOC home lab with Wazuh</h3>
+    <p class="status">Ongoing, with write-ups published as each stage is finished</p>
+    <p>An isolated lab built to practise log collection, detection, alert triage and investigation. A Wazuh manager and dashboard on Ubuntu Server monitors a Windows 10 endpoint, while a Kali Linux machine simulates attacks.</p>
+    <ul>
+      <li>Installed and configured Wazuh and connected a Windows 10 agent.</li>
+      <li>Improved endpoint visibility with Sysmon and Auditd telemetry.</li>
+      <li>Simulated an RDP compromise and investigated the alerts, mapping activity to MITRE ATT&amp;CK.</li>
+      <li>Reviewed network traffic for security monitoring with Wireshark.</li>
+    </ul>
+    <p class="tools">Wazuh, Ubuntu Server, Windows 10, Kali Linux, VMware Workstation, Sysmon, Auditd, Wireshark, MITRE ATT&amp;CK Navigator</p>
+    <ul class="writeups">
+      <li><a href="https://github.com/mheedayOL/soc-home-lab/tree/main/01-lab-setup">Part 1: Lab setup</a></li>
+      <li><a href="https://github.com/mheedayOL/soc-home-lab/tree/main/02-Visibility-and-Telemetry">Part 2: Visibility and telemetry</a></li>
+      <li><a href="https://github.com/mheedayOL/soc-home-lab/tree/main/03-RDP%20Compromise%20%26%20MITRE%20ATT%26CK%20Mapping">Part 3: RDP compromise and MITRE mapping</a></li>
+      <li><a href="https://github.com/mheedayOL/soc-home-lab/tree/main/04-Network%20Security%20Monitoring">Part 4: Network security monitoring</a></li>
+    </ul>
+  </article>
+
+  <article class="project wip">
+    <h3>Suricata IDS integrated with Wazuh</h3>
+    <p class="status">In progress, SOC boot camp capstone</p>
+    <p>Deploying the Suricata intrusion detection system, sending its alerts into the Wazuh SIEM, running a test scenario and investigating the ingested logs.</p>
+    <p class="tools">Suricata, Wazuh</p>
+  </article>
+
+  <article class="project">
+    <h3>TryHackMe SOC Level 1</h3>
+    <p class="status">Completed learning path</p>
+    <p>Hands-on practice in alert triage, SIEM use and incident investigation.</p>
+    <p><a href="https://tryhackme.com/p/LW13">View my TryHackMe profile</a></p>
+  </article>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><h3>Detection and monitoring</h3><p>Wazuh, Splunk, Sysmon, Auditd, Suricata, Wireshark</p></div>
+    <div><h3>Frameworks</h3><p>MITRE ATT&amp;CK, NIST CSF, NIST RMF, NIST SP 800-53</p></div>
+    <div><h3>Systems</h3><p>Linux, Windows, virtualisation with VMware</p></div>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap prose">
+  <h2>About</h2>
+  <p>I studied at the Federal University of Technology Akure and I’m based in Lagos, Nigeria. I’m building a career in security operations, with an interest in governance, risk and compliance.</p>
+  <p>I learn by building: I set up a lab, break it on purpose, then write up what the logs showed. I’m looking for SOC analyst roles (on-site, hybrid or remote).</p>
+</div></section>
+
+<section id="contact"><div class="wrap prose">
+  <h2>Contact</h2>
+  <p>The best ways to reach me:</p>
+  <p>
+    <a href="mailto:mhorlagunju@gmail.com">mhorlagunju@gmail.com</a><br>
+    <a href="https://www.linkedin.com/in/janet-olamide-olagunju">LinkedIn</a><br>
+    <a href="https://github.com/mheedayOL">GitHub</a>
+  </p>
+</div></section>
+</main>
+
+<footer><div class="wrap">All lab testing is done in an isolated environment on machines I own.</div></footer>
+</body>
+</html>
