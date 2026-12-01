@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy by Design in Healthcare Systems | Janet Olamide Olagunju</title>
+<meta name="description" content="Research summary: a framework for implementing Privacy-by-Design principles in healthcare systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f3f6f8; --surface:#ffffff; --ink:#14202b; --muted:#506070;
+  --line:#d3dce4; --accent:#0b6e6e; --accent-ink:#ffffff; --signal:#c2410c;
+  --head:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"Source Sans 3","Segoe UI",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e161d; --surface:#15212b; --ink:#e6edf3; --muted:#9db0bf;
+    --line:#26384a; --accent:#4fd1c5; --accent-ink:#06201e; --signal:#fb923c;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+.wrap{max-width:52rem;margin:0 auto;padding:0 1.25rem}
+.top{padding:1.5rem 0 0}
+.back{display:inline-block;padding:.5rem 1.1rem;border:2px solid var(--accent);border-radius:3rem;font-weight:600;text-decoration:none}
+header.intro{padding:2.5rem 0 1.5rem}
+.tag{display:inline-block;border:1px solid var(--line);background:var(--surface);border-radius:2rem;padding:.25rem .9rem;font-size:.95rem;color:var(--muted);margin-bottom:1rem}
+h1{font:800 clamp(2rem,6vw,3.2rem)/1.1 var(--head);letter-spacing:-.025em;margin:0 0 1rem}
+.meta{color:var(--muted);margin:0}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:1.5rem;padding:1.75rem 1.5rem;margin-bottom:1.25rem}
+@media(min-width:48rem){.panel{padding:2.25rem}}
+h2{font:700 1.6rem/1.2 var(--head);letter-spacing:-.015em;margin:0 0 .75rem}
+h3{font:700 1.15rem/1.3 var(--head);margin:0 0 .25rem}
+.panel p{margin:0 0 .9rem}
+.panel p:last-child{margin-bottom:0}
+.panel ul{margin:.4rem 0 0;padding-left:1.2rem}
+.panel li{margin:.35rem 0}
+.hps{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin-top:1rem}
+.hp{background:var(--bg);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:1rem;padding:1.1rem 1.2rem}
+.hp:nth-child(even){border-top-color:var(--signal)}
+.hp .n{font:800 1.8rem var(--head);color:var(--accent)}
+.hp:nth-child(even) .n{color:var(--signal)}
+.hp p{margin:.3rem 0 0;font-size:1rem}
+.basis{color:var(--muted);font-size:.95rem}
+.regs{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;list-style:none;margin:.75rem 0 0}
+.regs li{border:1px solid var(--line);background:var(--bg);border-radius:2rem;padding:.3rem .9rem;margin:0}
+footer{padding:1.5rem 0 3rem;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><a class="back" href="index.html#work">Back to portfolio</a></div>
+
+  <header class="intro">
+    <span class="tag">Undergraduate research | GRC and data privacy</span>
+    <h1>A framework for implementing Privacy-by-Design principles in healthcare systems</h1>
+    <p class="meta">Janet Olamide Olagunju | Department of Cybersecurity, Federal University of Technology Akure, Ondo State, Nigeria | September 2024</p>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2>Research question</h2>
+      <p>How can a Privacy-by-Design (PbD) framework be designed for healthcare systems so that patient privacy is preserved during data collection, storage, access and sharing?</p>
+    </section>
+
+    <section class="panel">
+      <h2>Method</h2>
+      <ul>
+        <li><strong>Data collection:</strong> privacy policies, protocols and regulatory documents from selected healthcare facilities, gathered to understand current privacy practices.</li>
+        <li><strong>Data analysis:</strong> a review of the collected material to identify recurring privacy challenges and to assess how effective the proposed framework would be.</li>
+        <li><strong>Comparative analysis:</strong> seven existing PbD frameworks compared to identify their limitations and the components the new framework needed, including Ann Cavoukian’s seven foundational PbD principles, Jaap-Henk Hoepman’s privacy design strategies and Privacy Impact Assessment (PIA).</li>
+        <li><strong>Framework development:</strong> built iteratively from a literature review and conceptual analysis, with an architecture covering patient health records and a modular design that adapts to different healthcare settings.</li>
+      </ul>
+    </section>
+
+    <section class="panel">
+      <h2>Main findings</h2>
+      <h3>Four healthcare principles (HPs)</h3>
+      <p>The study proposed four healthcare principles that complement the seven PbD principles, to simplify system design and protect the flow of patient data.</p>
+      <div class="hps">
+        <div class="hp"><span class="n">HP1</span><h3>Privacy and data sharing notices</h3>
+          <p>Clear confidentiality notices that tell users how their data is stored, used, shared and deleted.</p>
+          <p class="basis">Based on PbD1 and PbD2</p></div>
+        <div class="hp"><span class="n">HP2</span><h3>Transparency and trust with users</h3>
+          <p>Just-in-time notices that explain why each specific data field is collected.</p>
+          <p class="basis">Based on PbD3 and PbD6</p></div>
+        <div class="hp"><span class="n">HP3</span><h3>Allowing users to manage personal data</h3>
+          <p>Users actively manage their data and give consent, for example by ticking a checkbox for the terms and conditions.</p>
+          <p class="basis">Based on PbD3, PbD4 and PbD7</p></div>
+        <div class="hp"><span class="n">HP4</span><h3>Data collection minimisation</h3>
+          <p>Collect only what is needed by reviewing its purpose, and protect it with anonymisation, pseudonymisation or encryption.</p>
+          <p class="basis">Based on PbD2 and PbD5</p></div>
+      </div>
+      <h3 style="margin-top:1.75rem">Privacy strategies and mechanisms</h3>
+      <p>The framework brings together data-oriented strategies (minimise, hide, separate, abstract) and process-oriented strategies (inform, control, enforce, demonstrate), supported by mechanisms such as encryption and Dynamic Data Masking (DDM). DDM was implemented with full masking, partial value blurring, email blurring and random masking functions, along with permission settings.</p>
+      <h3 style="margin-top:1.25rem">Implementation and prototype</h3>
+      <p>The framework was put into practice by showing an agreement notice at registration (HP1), followed by just-in-time notices on specific data fields (HP2), and letting users authorise how their data is managed (HP3). Prototypes were built for patient registration (personal details, allergies and medicines) and for doctor registration and profile (patient records).</p>
+    </section>
+
+    <section class="panel">
+      <h2>Regulations covered</h2>
+      <ul class="regs">
+        <li>HIPAA (United States)</li>
+        <li>GDPR (Europe)</li>
+        <li>NDPA (Nigeria)</li>
+      </ul>
+      <p style="margin-top:1rem">The study includes a section on how the proposed HPs fit the Nigeria Data Protection Act, covering purpose limitation, data minimisation, data subject rights, end-to-end security, storage limitation, integrity and confidentiality, cross-border transfers and accountability.</p>
+    </section>
+  </main>
+
+  <footer><a class="back" href="index.html#work">Back to portfolio</a></footer>
+</div>
+</body>
+</html>
