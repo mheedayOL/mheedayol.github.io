@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ISO 27001 Risk Assessment (Hypothetical) | Janet Olamide Olagunju</title>
+<meta name="description" content="Hypothetical ISO 27001 risk assessment of a fictional small healthcare clinic.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="pill"><nav aria-label="Main"><a href="index.html">Home</a><a aria-current="page" href="projects.html">Projects</a><a href="about.html">About</a><a href="writeups.html">Write-ups</a><a class="cta" href="contact.html">Contact me</a></nav></div>
+<main>
+<header class="wrap pagehead">
+  <span class="tag">GRC | Hypothetical practice scenario</span>
+  <h1>ISO 27001 information security risk assessment: a small healthcare clinic</h1>
+  <p class="meta">Janet Olamide Olagunju | 1 December 2026 | Fictional organisation and assumed data</p>
+</header>
+
+<section class="seg"><div class="wrap"><div class="panel rep">
+  <h2>About this report</h2>
+  <p>This is a practice exercise. The clinic, its staff numbers, systems and every rating below are invented assumptions, written to practise the risk assessment process in ISO/IEC 27001:2022 (clauses 6.1.2 and 6.1.3). It is not based on a real organisation or real client data.</p>
+</div></div></section>
+
+<section class="seg"><div class="wrap"><div class="panel rep">
+  <h2>Executive summary</h2>
+  <p>I assessed the information security risks of a fictional small private clinic (“the Clinic”) that holds sensitive patient data. I identified <strong>10 risks</strong>. Before controls, 1 was Critical, 7 were High and 2 were Medium. The highest risk is ransomware on the records server and workstations, followed by phishing that steals staff email credentials and loss of patient data through unreliable backups. After the recommended controls, no risk remains High or Critical.</p>
+  <div class="stats">
+    <div class="stat"><b>10</b><span>Risks identified</span></div>
+    <div class="stat"><b>8</b><span>Critical or High before controls</span></div>
+    <div class="stat"><b>0</b><span>Critical or High after controls</span></div>
+  </div>
+</div></div></section>
+
+<section class="seg"><div class="wrap"><div class="panel rep">
+  <h2>Scope and context</h2>
+  <p><strong>Organisation (assumed):</strong> a private clinic with 20 staff and about 3,000 registered patients, based in Nigeria. It processes personal health data, so the Nigeria Data Protection Act (NDPA) applies.</p>
+  <p><strong>In scope:</strong> the patient records server, the patient registration web portal, staff workstations and laptops, cloud email, the clinic Wi-Fi network, backups and paper patient files.</p>
+  <p><strong>Out of scope:</strong> third-party laboratories, medical equipment and the building’s structure.</p>
+</div></div></section>
+
+<section class="seg"><div class="wrap"><div class="panel rep">
+  <h2>Methodology</h2>
+  <p>I followed the ISO/IEC 27001 approach: define scope, list assets, identify threats and vulnerabilities, score likelihood and impact, evaluate against acceptance criteria, choose treatments and Annex A controls, then re-score the residual risk.</p>
+  <h3>Scoring</h3>
+  <p><strong>Likelihood:</strong> 1 Rare, 2 Unlikely, 3 Possible, 4 Likely, 5 Almost certain. <strong>Impact:</strong> 1 Negligible, 2 Minor, 3 Moderate, 4 Major (large patient data breach or regulatory action), 5 Severe (patient safety affected, long outage or major penalty). <strong>Risk score = likelihood × impact.</strong></p>
+  <div class="scroll"><table>
+    <tr><th>Score</th><th>Rating</th><th>Acceptance rule</th></tr>
+    <tr><td>1 to 4</td><td><span class="sev low">Low</span></td><td>Accept and monitor</td></tr>
+    <tr><td>5 to 9</td><td><span class="sev med">Medium</span></td><td>Accept only with management approval and monitoring</td></tr>
+    <tr><td>10 to 16</td><td><span class="sev high">High</span></td><td>Must be treated</td></tr>
+    <tr><td>17 to 25</td><td><span class="sev crit">Critical</span></td><td>Must be treated first</td></tr>
+  </table></div>
+</div></div></section>
+
+<section class="seg"><div class="wrap"><div class="panel rep">
+  <h2>Asset inventory</h2>
+  <div class="scroll"><table>
+    <tr><th>ID</th><th>Asset</th><th>Information held</th><th>Most important property</th></tr>
+    <tr><td>A1</td><td>Patient records server (on site)</td><td>Medical records, test results</td><td>Confidentiality, availability</td></tr>
+    <tr><td>A2</td><td>Staff workstations and laptops (12)</td><td>Cached patient data, emails</td><td>Confidentiality</td></tr>
+    <tr><td>A3</td><td>Cloud email accounts</td><td>Patient correspondence, referrals</td><td>Confidentiality</td></tr>
+    <tr><td>A4</td><td>Wi-Fi network and router</td><td>All network traffic</td><td>Confidentiality, integrity</td></tr>
+    <tr><td>A5</td><td>Paper patient files</td><td>Older patient records</td><td>Confidentiality</td></tr>
+    <tr><td>A6</td><td>Backups (one external drive)</td><td>Copy of the records database</td><td>Availability</td></tr>
+    <tr><td>A7</td><td>Patient registration web portal</td><td>Personal details, allergies, medicines</td><td>Confidentiality, integrity</td></tr>
+  </table></div>
+</div></div></section>
+
+<section class="seg"><div class="wrap"><div class="panel rep">
+  <h2>Risk register (before controls)</h2>
+  <div class="scroll"><table>
+    <tr><th>ID</th><th>Asset</th><th>Threat and vulnerability</th><th>L</th><th>I</th><th>Score</th><th>Rating</th></tr>
+    <tr><td>R1</td><td>A3</td><td>Phishing steals staff email credentials. No multi-factor authentication and little staff training.</td><td>4</td><td>4</td><td>16</td><td><span class="sev high">High</span></td></tr>
+    <tr><td>R2</td><td>A1, A2</td><td>Ransomware encrypts records and workstations. Systems are patched irregularly and have no endpoint protection.</td><td>4</td><td>5</td><td>20</td><td><span class="sev crit">Critical</span></td></tr>
+    <tr><td>R3</td><td>A6, A1</td><td>Patient data lost after hardware failure or ransomware. The single backup drive is kept in the same room and never tested.</td><td>3</td><td>5</td><td>15</td><td><span class="sev high">High</span></td></tr>
+    <tr><td>R4</td><td>A1</td><td>Staff access records they don’t need. Shared accounts and broad permissions.</td><td>3</td><td>4</td><td>12</td><td><span class="sev high">High</span></td></tr>
+    <tr><td>R5</td><td>A4</td><td>Attacker or visitor reaches clinic systems through Wi-Fi. Patients and staff share one network.</td><td>3</td><td>4</td><td>12</td><td><span class="sev high">High</span></td></tr>
+    <tr><td>R6</td><td>A7</td><td>Web attack such as SQL injection exposes patient data. Outdated portal software and no security testing.</td><td>3</td><td>5</td><td>15</td><td><span class="sev high">High</span></td></tr>
+    <tr><td>R7</td><td>A2</td><td>Laptop is lost or stolen with patient data on it. Disks are not encrypted.</td><td>3</td><td>4</td><td>12</td><td><span class="sev high">High</span></td></tr>
+    <tr><td>R8</td><td>A5</td><td>Unauthorised person reads or removes paper files. Cabinets are often left unlocked.</td><td>2</td><td>4</td><td>8</td><td><span class="sev med">Medium</span></td></tr>
+    <tr><td>R9</td><td>A1</td><td>Power cut or hardware fault takes the records server offline. No backup power or spare.</td><td>3</td><td>3</td><td>9</td><td><span class="sev med">Medium</span></td></tr>
+    <tr><td>R10</td><td>All</td><td>Breach is mishandled and NDPA obligations are missed. No documented incident or data retention process.</td><td>3</td><td>4</td><td>12</td><td><span class="sev high">High</span></td></tr>
+  </table></div>
+</div></div></section>
+
+<section class="seg"><div class="wrap"><div class="panel rep">
+  <h2>Risk treatment and residual risk</h2>
+  <p>ISO 27001 allows four treatment options: modify (apply controls), retain, avoid or share. Under my acceptance rule every High and Critical risk must be treated, so I chose <strong>modify</strong> for all ten risks, and also <strong>share</strong> for R2 through cyber insurance.</p>
+  <div class="scroll"><table>
+    <tr><th>ID</th><th>Selected Annex A controls (ISO/IEC 27001:2022)</th><th>Residual L × I</th><th>Residual rating</th></tr>
+    <tr><td>R1</td><td>6.3 Awareness and training; 8.5 Secure authentication (multi-factor)</td><td>2 × 4 = 8</td><td><span class="sev med">Medium</span></td></tr>
+    <tr><td>R2</td><td>8.7 Protection against malware; 8.8 Technical vulnerability management; 8.13 Information backup</td><td>2 × 4 = 8</td><td><span class="sev med">Medium</span></td></tr>
+    <tr><td>R3</td><td>8.13 Information backup (3-2-1, offsite, encrypted, tested restores); 5.30 ICT readiness for business continuity</td><td>2 × 3 = 6</td><td><span class="sev med">Medium</span></td></tr>
+    <tr><td>R4</td><td>5.15 Access control; 5.16 Identity management; 5.18 Access rights; 8.15 Logging</td><td>2 × 3 = 6</td><td><span class="sev med">Medium</span></td></tr>
+    <tr><td>R5</td><td>8.20 Networks security; 8.22 Segregation of networks (separate guest Wi-Fi)</td><td>2 × 3 = 6</td><td><span class="sev med">Medium</span></td></tr>
+    <tr><td>R6</td><td>8.8 Technical vulnerability management; 8.28 Secure coding; 8.29 Security testing; 8.24 Use of cryptography (TLS)</td><td>2 × 4 = 8</td><td><span class="sev med">Medium</span></td></tr>
+    <tr><td>R7</td><td>8.1 User endpoint devices; 8.24 Use of cryptography (full-disk encryption)</td><td>2 × 3 = 6</td><td><span class="sev med">Medium</span></td></tr>
+    <tr><td>R8</td><td>7.2 Physical entry; 7.7 Clear desk and clear screen</td><td>1 × 4 = 4</td><td><span class="sev low">Low</span></td></tr>
+    <tr><td>R9</td><td>7.11 Supporting utilities (UPS); 8.14 Redundancy of information processing facilities</td><td>2 × 2 = 4</td><td><span class="sev low">Low</span></td></tr>
+    <tr><td>R10</td><td>5.34 Privacy and protection of PII; 5.31 Legal and regulatory requirements; 5.24 Incident management planning</td><td>2 × 3 = 6</td><td><span class="sev med">Medium</span></td></tr>
+  </table></div>
+  <p>After treatment, 2 risks are Low and 8 are Medium. The Medium risks need management approval and ongoing monitoring under the acceptance rule.</p>
+</div></div></section>
+
+<section class="seg"><div class="wrap"><div class="panel rep">
+  <h2>Risk treatment plan: top priorities</h2>
+  <div class="scroll"><table>
+    <tr><th>Priority</th><th>Risk</th><th>Action</th><th>Owner</th><th>Target</th></tr>
+    <tr><td>1</td><td>R2</td><td>Install endpoint protection on all machines, patch operating systems and applications monthly, and take out cyber insurance.</td><td>IT support lead</td><td>30 days</td></tr>
+    <tr><td>2</td><td>R1</td><td>Turn on multi-factor authentication for every email account and train all 20 staff on spotting phishing.</td><td>Practice manager</td><td>30 days (MFA), 60 days (training)</td></tr>
+    <tr><td>3</td><td>R3</td><td>Move to 3-2-1 backups with one encrypted offsite copy, and test a full restore each quarter.</td><td>IT support lead</td><td>45 days</td></tr>
+  </table></div>
+  <p>Next in line are R6 (portal security testing and updates), then R4, R5, R7 and R10. The owners and target dates are assumptions for this exercise.</p>
+</div></div></section>
+
+<section class="seg"><div class="wrap"><div class="panel rep">
+  <h2>Limitations and next steps</h2>
+  <ul>
+    <li>The organisation, assets and scores are hypothetical. A real assessment would use interviews, system inspection and the organisation’s own risk appetite.</li>
+    <li>Likelihood and impact scores are judgement-based, so different assessors could score them differently.</li>
+    <li>Annex A control names follow ISO/IEC 27001:2022, but I have only selected controls and have not produced a full Statement of Applicability.</li>
+    <li><strong>Next steps:</strong> write the Statement of Applicability, add cost estimates to the treatment plan, and review the register after each treatment is completed.</li>
+  </ul>
+</div></div></section>
+
+<p class="more" style="padding-bottom:2rem"><a class="btn ghost" href="projects.html">Back to projects</a></p>
+</main>
+<footer><div class="wrap">All lab testing is done in an isolated environment on machines I own.</div></footer>
+</body>
+</html>

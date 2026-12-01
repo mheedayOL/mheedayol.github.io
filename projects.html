@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Janet Olamide Olagunju</title>
+<meta name="description" content="Security operations, GRC and WordPress web design projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="pill"><nav aria-label="Main"><a href="index.html">Home</a><a aria-current="page" href="projects.html">Projects</a><a href="about.html">About</a><a href="writeups.html">Write-ups</a><a class="cta" href="contact.html">Contact me</a></nav></div>
+<main>
+<section class="seg" id="projects"><div class="wrap"><div class="panel">
+  <h2>Projects</h2>
+  <p class="sub">Labs, assessments, research and sites I’ve built, grouped by area.</p>
+
+  <h3 class="group">Security operations</h3>
+  <div class="cards">
+    <article class="card">
+      <div class="thumb"><img src="images/soc-home-lab.png" alt="" onerror="this.remove()"><span>Wazuh</span></div>
+      <div class="body">
+        <p class="tag">Ongoing lab</p><h3>SOC home lab with Wazuh</h3>
+        <p>Wazuh on Ubuntu Server monitoring a Windows 10 endpoint, with attacks simulated from Kali Linux and investigated, then mapped to MITRE ATT&amp;CK.</p>
+        <p class="tools">Wazuh, Sysmon, Auditd, Wireshark, VMware</p>
+        <div class="links"><a href="https://github.com/mheedayOL/soc-home-lab/">Repository</a><a href="writeups.html">Write-ups</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="thumb"><span>Suricata</span></div>
+      <div class="body">
+        <p class="tag">In progress, boot camp capstone</p><h3>Suricata IDS integrated with Wazuh</h3>
+        <p>Deploying Suricata, sending its alerts into the SIEM, running a test scenario and investigating the ingested logs.</p>
+        <p class="tools">Suricata, Wazuh</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="thumb"><span>TryHackMe</span></div>
+      <div class="body">
+        <p class="tag">Ongoing learning path</p><h3>TryHackMe SOC Level 1</h3>
+        <p>Hands-on practice in alert triage, SIEM use and incident investigation.</p>
+        <div class="links"><a href="https://tryhackme.com/p/YOUR-USERNAME">My profile</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="thumb"><span>Nmap</span></div>
+      <div class="body">
+        <p class="tag">Technical security project</p><h3>Network reconnaissance and vulnerability assessment</h3>
+        <p>Scanned an intentionally vulnerable Metasploitable 2 VM from Kali Linux, confirmed a critical vsFTPd backdoor and wrote up findings with remediation recommendations.</p>
+        <p class="tools">Nmap, Kali Linux, Metasploitable 2</p>
+        <div class="links"><a href="nmap-vulnerability-assessment.html">Read the report</a></div>
+      </div>
+    </article>
+  </div>
+
+  <h3 class="group grc">Governance, risk and compliance (GRC)</h3>
+  <div class="cards">
+    <article class="card grc">
+      <div class="thumb"><span>ISO 27001</span></div>
+      <div class="body">
+        <p class="tag">GRC project (hypothetical scenario)</p><h3>ISO 27001 information security risk assessment</h3>
+        <p>Practice assessment of a fictional small clinic: 10 risks scored, controls chosen from ISO/IEC 27001 Annex A and residual risk re-scored.</p>
+        <p class="tools">ISO/IEC 27001, NIST CSF</p>
+        <div class="links"><a href="iso-27001-risk-assessment.html">Read the report</a></div>
+      </div>
+    </article>
+    <article class="card grc">
+      <div class="thumb"><span>Privacy</span></div>
+      <div class="body">
+        <p class="tag">Undergraduate research</p><h3>Privacy by Design in healthcare</h3>
+        <p>A framework for building Privacy-by-Design into healthcare systems, with four proposed healthcare principles, data masking and a working prototype.</p>
+        <p class="tools">NDPA, GDPR, HIPAA</p>
+        <div class="links"><a href="privacy-by-design.html">Read the summary</a></div>
+      </div>
+    </article>
+  </div>
+
+  <h3 class="group">Web design (WordPress)</h3>
+  <div class="cards">
+    <article class="card">
+      <div class="thumb"><img src="images/levex.png" alt="LevEx homepage" onerror="this.remove()"><span>LevEx</span></div>
+      <div class="body">
+        <p class="tag">Consulting and web design</p><h3>LevEx Integrated Logistics</h3>
+        <p>Logistics platform website, built with attention to authentication, user roles and security requirements.</p>
+        <p class="tools">WordPress, Elementor</p>
+        <div class="links"><a href="#">Visit site</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="thumb"><img src="images/site-2.png" alt="[Site 2 name] homepage" onerror="this.remove()"><span>Your site here</span></div>
+      <div class="body">
+        <p class="tag">WordPress website</p><h3>[Site 2 name]</h3>
+        <p>[One line on the client, the goal and what you built.]</p>
+        <p class="tools">WordPress</p>
+        <div class="links"><a href="#">Visit site</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="thumb"><img src="images/site-3.png" alt="[Site 3 name] homepage" onerror="this.remove()"><span>Your site here</span></div>
+      <div class="body">
+        <p class="tag">WordPress website</p><h3>[Site 3 name]</h3>
+        <p>[One line on the client, the goal and what you built.]</p>
+        <p class="tools">WordPress</p>
+        <div class="links"><a href="#">Visit site</a></div>
+      </div>
+    </article>
+    <article class="card">
+      <div class="thumb"><img src="images/site-4.png" alt="[Site 4 name] homepage" onerror="this.remove()"><span>Your site here</span></div>
+      <div class="body">
+        <p class="tag">WordPress website</p><h3>[Site 4 name]</h3>
+        <p>[One line on the client, the goal and what you built.]</p>
+        <p class="tools">WordPress</p>
+        <div class="links"><a href="#">Visit site</a></div>
+      </div>
+    </article>
+  </div>
+  <p style="margin:1.5rem 0 0"><a class="btn primary" href="https://www.behance.net/YOUR-USERNAME">See more of my web design on Behance</a></p>
+  <p class="sub" style="margin:.6rem 0 0">More WordPress sites, funnels and design work.</p>
+
+  <div class="stats">
+    <div class="stat"><b>6</b><span>Certificates and trainings</span></div>
+    <div class="stat"><b>4</b><span>Home lab write-ups</span></div>
+    <div class="stat"><b>2</b><span>Focus areas: SOC and GRC</span></div>
+  </div>
+</div></div></section>
+</main>
+<footer><div class="wrap">All lab testing is done in an isolated environment on machines I own.</div></footer>
+</body>
+</html>
