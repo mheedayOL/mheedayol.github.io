@@ -133,3 +133,11 @@ footer{background:var(--surface);border-top:1px solid var(--line);padding:1.75re
 .foot-nav a:hover{color:var(--accent)}
 footer p{margin:0}
 
+
+/* Full-width homepage introduction */
+.hero .lead {
+    width: 100%;
+    max-width: none;
+    margin: 0 0 1.75rem;
+    line-height: 1.7;
+}
